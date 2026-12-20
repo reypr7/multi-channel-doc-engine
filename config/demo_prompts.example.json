@@ -1,0 +1,62 @@
+{
+  "archival_demo_storyboard": {
+    "system_instruction": "PLACEHOLDER: Provide your editorial tone, pacing guidelines, factual grounding rules, and citation format here. Output strict JSON matching storyboard_schema.",
+    "storyboard_schema": {
+      "title": "string (<= 80 chars, neutral working title)",
+      "hook_line": "string (1 concise sentence)",
+      "chapters": [
+        {
+          "chapter_title": "string",
+          "beats": [
+            {
+              "beat_id": 1,
+              "narration": "string (spoken voiceover sentence(s))",
+              "visual_mode": "archival_photo_plate | archival_map | editorial_stat_card | timeline_strip | source_document | comparison_split",
+              "headline_keyword": "string (1-3 words max or numeric metric)",
+              "sub_value": "string (year, percentage, or short metric)",
+              "media_query": "string (generic stock/archive search query)",
+              "geo_mentions": ["optional list of place names for dynamic map routing"],
+              "year_mentions": ["optional 4-digit years for timeline/map stamps"]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "string",
+          "url": "https://example.org/primary-source"
+        }
+      ]
+    }
+  },
+  "noir_telemetry_demo_storyboard": {
+    "system_instruction": "PLACEHOLDER: Provide your investigative structure, technical accuracy rules, and strict JSON formatting constraints here. Output strict JSON matching storyboard_schema.",
+    "storyboard_schema": {
+      "title": "string (<= 80 chars, neutral working title)",
+      "hook_line": "string (1 concise sentence)",
+      "chapters": [
+        {
+          "chapter_title": "string",
+          "beats": [
+            {
+              "beat_id": 1,
+              "narration": "string (spoken voiceover sentence(s))",
+              "visual_mode": "telemetry_ledger | node_network_graph | noir_map | evidence_photo_frame | metric_counter | terminal_timeline",
+              "headline_keyword": "string (1-3 words max or numeric metric)",
+              "sub_value": "string (dollar figure, ratio, or timestamp)",
+              "media_query": "string (generic technical/editorial search query)",
+              "entities": ["optional node labels for network/ledger visuals"],
+              "geo_mentions": ["optional list of place names for dynamic map routing"]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "string",
+          "url": "https://example.org/primary-source"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# Derived via AST import scan across src/
+# System binaries required separately (not pip packages):
+#   - ffmpeg and ffprobe on PATH
+#   - Chromium for Playwright: `playwright install chromium`
+
+# Core pipeline dependencies
+Pillow
+numpy
+soundfile
+playwright
+google-genai
+gradio-client
+huggingface-hub
+
+# Optional YouTube / Drive OAuth upload hook (unused when SEMI_AUTO=1)
+google-api-python-client
+google-auth
+google-auth-oauthlib
+
+# Optional thumbnail background cutout
+rembg
+
+# Legacy/optional audio_engine.py fallback imports (not required for default cloud TTS path):
+#   edge-tts
+#   kokoro
+#   torch

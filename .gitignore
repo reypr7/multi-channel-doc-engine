@@ -1,0 +1,86 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+telegram_config.json
+client_secret*.json
+credentials*.json
+token*.json
+token*.pickle
+*.pickle
+*.pkl
+*.pem
+*.key
+secrets/
+youtube_auth/
+
+# Local private configs
+config/local_*.json
+local_*.json
+CHANNEL_LOCK_SPEC.json
+channels.json
+
+# Generated media, audio, images & outputs
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.srt
+episodes/
+exports/
+output/
+checkpoints/
+media_cache/
+_media_cache/
+thumb_history/
+logs/
+*.log
+
+# Private vault assets & integrity manifests
+visual_vault/
+VISUAL_VAULT/
+manifest.sha256
+refs/
+approved_demos/
+
+# Local scripts, patches & backups
+*.ps1
+_*.py
+!__init__.py
+*.bak*
+*.tmp
+_backup*/
+_locked_backups*/
+_pack/
+_vault_stage*/
+
+# Local third-party geo bundles (download via assets/geo/README.md)
+assets/geo/*.json
+assets/geo/*.geojson
+assets/geo/*.js
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

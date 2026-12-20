@@ -1,0 +1,65 @@
+{
+  "lock_version": "demo-v1.0",
+  "global_rules": {
+    "max_av_drift_sec": 0.05,
+    "cross_episode_thumb_dedupe_last_n": 10,
+    "max_dhash_hamming_dist": 8,
+    "min_photo_mean_luma_255": 28.0,
+    "max_consecutive_same_mode": 1,
+    "max_graph_per_10_beats": 2,
+    "min_graph_beat_gap": 3,
+    "max_doc_per_10_beats": 2,
+    "min_doc_beat_gap": 3,
+    "max_hero_per_episode": 4,
+    "min_hero_beat_gap": 4
+  },
+  "map_policy": {
+    "tiers": {
+      "world_overview": "countries-50m.json",
+      "regional_corridor": "countries-50m.json",
+      "subnational_optional": "region_override.geojson"
+    },
+    "max_maps_per_episode": 5,
+    "min_map_beat_gap": 4,
+    "require_frame_by_frame_capture": true,
+    "fallback_on_missing_geo": "editorial_card"
+  },
+  "channels": {
+    "archival_demo": {
+      "template_id": "archival_editorial",
+      "allow_fullbleed_photo_bg": false,
+      "photo_darken_factor": 0.94,
+      "allowed_modes": [
+        "archival_photo_plate",
+        "archival_map",
+        "editorial_stat_card",
+        "timeline_strip",
+        "source_document",
+        "comparison_split"
+      ],
+      "caps": {
+        "max_graph_beats": 4,
+        "max_doc_beats": 5,
+        "max_hero_beats": 3
+      }
+    },
+    "noir_telemetry_demo": {
+      "template_id": "dark_telemetry",
+      "allow_fullbleed_photo_bg": false,
+      "photo_darken_factor": 0.78,
+      "allowed_modes": [
+        "telemetry_ledger",
+        "node_network_graph",
+        "noir_map",
+        "evidence_photo_frame",
+        "metric_counter",
+        "terminal_timeline"
+      ],
+      "caps": {
+        "max_graph_beats": 5,
+        "max_doc_beats": 4,
+        "max_hero_beats": 4
+      }
+    }
+  }
+}
